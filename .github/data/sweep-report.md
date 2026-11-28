@@ -1,6 +1,14 @@
+## 1 gym page(s) changed — verify by hand before touching the map
+
+### Radji Barrett Jiu Jitsu
+https://radjibarrettjiujitsu.com/schedule
+
+- **+** `7:30 pm–8:30 pm adult grappling adults · beginner-friendly`
+- **−** `7:30 pm–8:30 pm adult wrestling adults · beginner-friendly`
+
 ## Unreachable 3+ days running
 
-- **Move Jiu Jitsu Academy** — https://movejiujitsu.com (53 days)
+- **Move Jiu Jitsu Academy** — https://movejiujitsu.com (54 days)
 
 ## Came back thin — probably a blocked fetch, not a change
 
@@ -10,8 +18,8 @@
 - **The Fight Lab USA** — https://www.thefightlabusa.com/ (22 schedule lines yesterday, 0 today; kept yesterday's copy)
 - **The Inferno Training Center** — https://www.infernotpc.com (1 schedule lines yesterday, 0 today; kept yesterday's copy)
 - **Binding Arts Jiu Jitsu** — https://www.bindingartsbjj.com/schedule (10 schedule lines yesterday, 1 today; kept yesterday's copy)
-- **Pinelands BJJ** — https://togelcasino29251.xyz/register (1 schedule lines yesterday, 0 today; kept yesterday's copy)
+- **Pinelands BJJ** — https://mpltoto-datahk.site/lite (1 schedule lines yesterday, 0 today; kept yesterday's copy)
 - **South Jersey BJJ** — https://sjbjj.com (10 schedule lines yesterday, 0 today; kept yesterday's copy)
 
 ---
-_2026-11-27 · 76 gyms checked · 75 reachable · 0 changed · 1 unreachable · 13 unreadable · 8 thin_
+_2026-11-28 · 76 gyms checked · 75 reachable · 1 changed · 1 unreachable · 13 unreadable · 8 thin_
