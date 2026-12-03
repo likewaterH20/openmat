@@ -1,14 +1,6 @@
-## 1 gym page(s) changed — verify by hand before touching the map
-
-### New Journey MMA
-https://newjourneymma.com/schedule
-
-- **+** `5:00pm`
-- **+** `5:00pm — kids gi-bjj`
-
 ## Unreachable 3+ days running
 
-- **Move Jiu Jitsu Academy** — https://movejiujitsu.com (57 days)
+- **Move Jiu Jitsu Academy** — https://movejiujitsu.com (58 days)
 
 ## Came back thin — probably a blocked fetch, not a change
 
@@ -23,4 +15,4 @@ https://newjourneymma.com/schedule
 - **South Jersey BJJ** — https://sjbjj.com (10 schedule lines yesterday, 0 today; kept yesterday's copy)
 
 ---
-_2026-12-02 · 76 gyms checked · 75 reachable · 1 changed · 1 unreachable · 12 unreadable · 9 thin_
+_2026-12-03 · 76 gyms checked · 75 reachable · 0 changed · 1 unreachable · 12 unreadable · 9 thin_
