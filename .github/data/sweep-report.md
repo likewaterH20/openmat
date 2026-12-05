@@ -1,6 +1,6 @@
 ## Unreachable 3+ days running
 
-- **Move Jiu Jitsu Academy** — https://movejiujitsu.com (59 days)
+- **Move Jiu Jitsu Academy** — https://movejiujitsu.com (60 days)
 
 ## Came back thin — probably a blocked fetch, not a change
 
@@ -11,8 +11,8 @@
 - **The Fight Lab USA** — https://www.thefightlabusa.com/ (22 schedule lines yesterday, 0 today; kept yesterday's copy)
 - **The Inferno Training Center** — https://www.infernotpc.com (1 schedule lines yesterday, 0 today; kept yesterday's copy)
 - **Binding Arts Jiu Jitsu** — https://www.bindingartsbjj.com/schedule (10 schedule lines yesterday, 1 today; kept yesterday's copy)
-- **Pinelands BJJ** — https://www.langkahanugerahtoto.info/wap.html (1 schedule lines yesterday, 0 today; kept yesterday's copy)
+- **Pinelands BJJ** — https://kointoto168.net/lite (1 schedule lines yesterday, 0 today; kept yesterday's copy)
 - **South Jersey BJJ** — https://sjbjj.com (10 schedule lines yesterday, 0 today; kept yesterday's copy)
 
 ---
-_2026-12-04 · 76 gyms checked · 75 reachable · 0 changed · 1 unreachable · 12 unreadable · 9 thin_
+_2026-12-05 · 76 gyms checked · 75 reachable · 0 changed · 1 unreachable · 11 unreadable · 9 thin_
