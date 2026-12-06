@@ -1,6 +1,6 @@
 ## Unreachable 3+ days running
 
-- **Move Jiu Jitsu Academy** — https://movejiujitsu.com (60 days)
+- **Move Jiu Jitsu Academy** — https://movejiujitsu.com (61 days)
 
 ## Came back thin — probably a blocked fetch, not a change
 
@@ -15,4 +15,4 @@
 - **South Jersey BJJ** — https://sjbjj.com (10 schedule lines yesterday, 0 today; kept yesterday's copy)
 
 ---
-_2026-12-05 · 76 gyms checked · 75 reachable · 0 changed · 1 unreachable · 11 unreadable · 9 thin_
+_2026-12-06 · 76 gyms checked · 75 reachable · 0 changed · 1 unreachable · 11 unreadable · 9 thin_
