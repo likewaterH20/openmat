@@ -1,6 +1,20 @@
+## 2 gym page(s) changed — verify by hand before touching the map
+
+### Fight Republic
+https://fight-rep.com/
+
+- **+** `wednesdays 6:15 pm · saturdays 9 am`
+- **−** `saturdays 9 am`
+
+### Ocean County BJJ
+https://oceancountybjj.com/schedule
+
+- **+** `6:30–7:15 pm kickboxing kickboxing`
+- **−** `6:30–7:00 pm striking striking`
+
 ## Unreachable 3+ days running
 
-- **Move Jiu Jitsu Academy** — https://movejiujitsu.com (61 days)
+- **Move Jiu Jitsu Academy** — https://movejiujitsu.com (62 days)
 
 ## Came back thin — probably a blocked fetch, not a change
 
@@ -15,4 +29,4 @@
 - **South Jersey BJJ** — https://sjbjj.com (10 schedule lines yesterday, 0 today; kept yesterday's copy)
 
 ---
-_2026-12-06 · 76 gyms checked · 75 reachable · 0 changed · 1 unreachable · 11 unreadable · 9 thin_
+_2026-12-08 · 76 gyms checked · 75 reachable · 2 changed · 1 unreachable · 11 unreadable · 9 thin_
