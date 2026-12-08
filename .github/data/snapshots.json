@@ -697,7 +697,7 @@
   "Move Jiu Jitsu Academy": {
    "checked": "2026-10-04",
    "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
-   "fails": 62,
+   "fails": 63,
    "lastFail": "2026-12-08",
    "lines": [
     "3:00 pm \u2013 open mat for everyone!",
