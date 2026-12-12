@@ -1,6 +1,10 @@
 ## Unreachable 3+ days running
 
-- **Move Jiu Jitsu Academy** — https://movejiujitsu.com (65 days)
+- **Chokelab BJJ Academy** — https://chokelabacademy.com/bjj-class-schedule-harrison-nj/ (3 days)
+- **Advanced Martial Arts** — https://advancedbjjnj.com/schedule/ (3 days)
+- **NJ Ronin Jiu Jitsu** — https://njronin.com/schedule/ (3 days)
+- **Move Jiu Jitsu Academy** — https://movejiujitsu.com (66 days)
+- **Silver Fox BJJ Butler** — https://www.silverfoxbjjbutler.com (3 days)
 
 ## Came back thin — probably a blocked fetch, not a change
 
@@ -10,8 +14,7 @@
 - **Pure Mixed Martial Arts** — https://puremixedmartialarts.com/Home/Schedule (40 schedule lines yesterday, 1 today; kept yesterday's copy)
 - **The Fight Lab USA** — https://www.thefightlabusa.com/ (22 schedule lines yesterday, 0 today; kept yesterday's copy)
 - **Binding Arts Jiu Jitsu** — https://www.bindingartsbjj.com/schedule (10 schedule lines yesterday, 1 today; kept yesterday's copy)
-- **Pinelands BJJ** — https://bs-capital-group.com/jobs/ (1 schedule lines yesterday, 0 today; kept yesterday's copy)
 - **South Jersey BJJ** — https://sjbjj.com (10 schedule lines yesterday, 0 today; kept yesterday's copy)
 
 ---
-_2026-12-11 · 76 gyms checked · 71 reachable · 0 changed · 5 unreachable · 11 unreadable · 8 thin_
+_2026-12-12 · 76 gyms checked · 70 reachable · 0 changed · 6 unreachable · 11 unreadable · 7 thin_
