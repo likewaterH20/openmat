@@ -1,10 +1,10 @@
 ## Unreachable 3+ days running
 
-- **Chokelab BJJ Academy** — https://chokelabacademy.com/bjj-class-schedule-harrison-nj/ (7 days)
-- **Advanced Martial Arts** — https://advancedbjjnj.com/schedule/ (7 days)
-- **NJ Ronin Jiu Jitsu** — https://njronin.com/schedule/ (7 days)
-- **Move Jiu Jitsu Academy** — https://movejiujitsu.com (70 days)
-- **Silver Fox BJJ Butler** — https://www.silverfoxbjjbutler.com (7 days)
+- **Chokelab BJJ Academy** — https://chokelabacademy.com/bjj-class-schedule-harrison-nj/ (8 days)
+- **Advanced Martial Arts** — https://advancedbjjnj.com/schedule/ (8 days)
+- **NJ Ronin Jiu Jitsu** — https://njronin.com/schedule/ (8 days)
+- **Move Jiu Jitsu Academy** — https://movejiujitsu.com (71 days)
+- **Silver Fox BJJ Butler** — https://www.silverfoxbjjbutler.com (8 days)
 
 ## Came back thin — probably a blocked fetch, not a change
 
@@ -18,4 +18,4 @@
 - **South Jersey BJJ** — https://sjbjj.com (10 schedule lines yesterday, 0 today; kept yesterday's copy)
 
 ---
-_2026-12-16 · 76 gyms checked · 70 reachable · 0 changed · 6 unreachable · 10 unreadable · 8 thin_
+_2026-12-16 · 76 gyms checked · 71 reachable · 0 changed · 5 unreachable · 10 unreadable · 8 thin_

@@ -23,7 +23,7 @@
   "Advanced Martial Arts": {
    "checked": "2026-12-08",
    "error": "RemoteDisconnected: Remote end closed connection without response",
-   "fails": 7,
+   "fails": 8,
    "lastFail": "2026-12-16",
    "lines": [
     "11:30- no gi",
@@ -148,13 +148,19 @@
    "watched": "https://www.bindingartsbjj.com/schedule"
   },
   "Bones Jiu Jitsu Academy": {
-   "checked": "2026-12-15",
-   "error": "HTTP 404",
-   "fails": 1,
-   "lastFail": "2026-12-16",
-   "lines": [],
+   "checked": "2026-12-16",
+   "fails": 0,
+   "lines": [
+    "5:30\u20139 pm",
+    "mon \u00b7 wed \u00b7 fri 6:30 am \u2013 12 pm \u00b7 5:30 \u2013 9 pm tue \u00b7 thu 10 am \u2013 12 pm \u00b7 5:30 \u2013 9 pm saturday 10 am \u2013 1 pm sunday 10:30 am \u2013 2 pm",
+    "mon \u00b7 wed \u00b7 fri 6:30 am\u201312 pm",
+    "open 7 days a week, with 6:30 am classes.",
+    "saturday 10 am\u20131 pm",
+    "sunday 10:30 am\u20132 pm",
+    "tue \u00b7 thu 10 am\u201312 pm"
+   ],
    "site": "https://bonesjiujitsu.com",
-   "text": 0,
+   "text": 7,
    "watched": "https://bonesjiujitsu.com"
   },
   "CULTR Fight Club": {
@@ -241,7 +247,7 @@
   "Chokelab BJJ Academy": {
    "checked": "2026-12-08",
    "error": "RemoteDisconnected: Remote end closed connection without response",
-   "fails": 7,
+   "fails": 8,
    "lastFail": "2026-12-16",
    "lines": [
     "10:30 am - 12:30 am adult all levels bjj (black gi - no gi)",
@@ -703,7 +709,7 @@
   "Move Jiu Jitsu Academy": {
    "checked": "2026-10-04",
    "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
-   "fails": 70,
+   "fails": 71,
    "lastFail": "2026-12-16",
    "lines": [
     "3:00 pm \u2013 open mat for everyone!",
@@ -731,7 +737,7 @@
   "NJ Ronin Jiu Jitsu": {
    "checked": "2026-12-08",
    "error": "RemoteDisconnected: Remote end closed connection without response",
-   "fails": 7,
+   "fails": 8,
    "lastFail": "2026-12-16",
    "lines": [
     "friday bjj gi 4:45pm-5:30pm",
@@ -1201,7 +1207,7 @@
   "Silver Fox BJJ Butler": {
    "checked": "2026-12-08",
    "error": "RemoteDisconnected: Remote end closed connection without response",
-   "fails": 7,
+   "fails": 8,
    "lastFail": "2026-12-16",
    "lines": [
     "image: 2026-0801.webp"
